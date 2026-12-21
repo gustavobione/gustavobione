@@ -4,8 +4,8 @@ import { writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  AMBER, BG, BLUE, BORDER, DIM, GREEN, GREEN2, MONO, MUTED, PANEL, PANEL2, PINK, RED, SANS, TEXT,
-  chips, esc, panel, paragraph, svg, text, wrap,
+  AMBER, BG, BLUE, BORDER, DIM, GREEN, GREEN2, MONO, MUTED, PANEL, PANEL2, PINK, RED, TEXT,
+  chips, panel, paragraph, svg, text, wrap,
 } from './theme.mjs';
 
 const OUT = dirname(fileURLToPath(import.meta.url));
@@ -200,22 +200,47 @@ function experience() {
 }
 
 // ------------------------------------------------------------------ cards de projeto
-function project({ tag, name, desc, stack, color, badge }) {
+// Animações dos cards. Tudo com `both`: sem suporte a animação, o card aparece parado e inteiro.
+const cardStyle = (delay, W) => `<style>
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes sweep{0%{transform:translateX(0)}55%,100%{transform:translateX(${W + 180}px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes nudge{0%,85%,100%{transform:none}92%{transform:translate(3px,-3px)}}
+.a1{animation:up .5s ease-out .05s both}.a2{animation:up .5s ease-out .2s both}
+.a3{animation:up .5s ease-out .35s both}.a4{animation:up .5s ease-out .5s both}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow .7s cubic-bezier(.2,.7,.2,1) .1s both}
+.sw{animation:sweep 5s ease-in-out ${delay}s infinite}
+.pl{animation:pulse 2.4s ease-in-out infinite}
+.ar{transform-box:fill-box;animation:nudge 4s ease-in-out ${delay}s infinite}
+</style>`;
+
+// Brilho que corre pela borda de cima do card (fica fora do card quando parado).
+const sweep = (W, color, r = 14) =>
+  `<defs><linearGradient id="swg" x1="0" x2="1"><stop offset="0" stop-color="${color}" stop-opacity="0"/>` +
+  `<stop offset=".5" stop-color="${color}" stop-opacity=".9"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient>` +
+  `<clipPath id="cc"><rect width="${W}" height="40" rx="${r}"/></clipPath></defs>` +
+  `<g clip-path="url(#cc)"><rect class="sw" x="-180" y="0" width="180" height="3" fill="url(#swg)"/></g>`;
+
+function project({ tag, name, desc, stack, color, badge }, i = 0) {
   const W = 440, H = 250, P = 24;
-  let body = panel(W, H);
-  body += `<rect x="${P}" y="0" width="56" height="3" rx="1.5" fill="${color}"/>`;
-  body += text(P, 40, tag, { size: 11, fill: color, font: MONO, weight: 700, extra: 'letter-spacing="1.2"' });
+  let body = cardStyle((i * 0.8).toFixed(1), W) + panel(W, H) + sweep(W, color);
+  body += `<rect class="bar" x="${P}" y="0" width="56" height="3" rx="1.5" fill="${color}"/>`;
+  let head = text(P, 40, tag, { size: 11, fill: color, font: MONO, weight: 700, extra: 'letter-spacing="1.2"' });
   if (badge) {
     const [lab, bc] = badge;
-    const bw = lab.length * 11 * 0.6 + 22;
-    body += `<rect x="${W - P - bw}" y="24" width="${bw}" height="22" rx="11" fill="${bc}" fill-opacity=".14" stroke="${bc}" stroke-opacity=".5"/>`;
-    body += text(W - P - bw / 2, 39, lab, { size: 11, fill: bc, font: MONO, weight: 700, anchor: 'middle' });
+    const bw = lab.length * 11 * 0.6 + 34;
+    const bx = W - P - bw;
+    head += `<rect x="${bx}" y="24" width="${bw}" height="22" rx="11" fill="${bc}" fill-opacity=".14" stroke="${bc}" stroke-opacity=".5"/>`;
+    head += `<circle class="pl" cx="${bx + 13}" cy="35" r="3.5" fill="${bc}"/>`;
+    head += text(bx + 22, 39, lab, { size: 11, fill: bc, font: MONO, weight: 700 });
   } else {
-    body += text(W - P, 40, 'github ↗', { size: 11.5, fill: DIM, font: MONO, anchor: 'end' });
+    head += `<g class="ar">${text(W - P, 40, 'github ↗', { size: 11.5, fill: DIM, font: MONO, anchor: 'end' })}</g>`;
   }
-  body += text(P, 76, name, { size: 22, fill: TEXT, weight: 700 });
-  body += paragraph(P, 106, desc, { size: 14, maxWidth: W - 2 * P, lh: 1.5 }).body;
-  body += chips(P, H - P - 24, stack, MUTED, 7, 11.5);
+  body += `<g class="a1">${head}</g>`;
+  body += `<g class="a2">${text(P, 76, name, { size: 22, fill: TEXT, weight: 700 })}</g>`;
+  body += `<g class="a3">${paragraph(P, 106, desc, { size: 14, maxWidth: W - 2 * P, lh: 1.5 }).body}</g>`;
+  body += `<g class="a4">${chips(P, H - P - 24, stack, MUTED, 7, 11.5)}</g>`;
   return svg(W, H, body, `${name}: ${desc}`);
 }
 
@@ -253,13 +278,13 @@ const PROJECTS = {
 };
 
 // ------------------------------------------------------------------ jogos (cards menores)
-function game({ name, desc, stack, color }) {
+function game({ name, desc, stack, color }, i = 0) {
   const W = 284, H = 160, P = 20;
-  let body = panel(W, H);
-  body += `<rect x="${P}" y="0" width="40" height="3" rx="1.5" fill="${color}"/>`;
-  body += text(P, 40, name, { size: 17, fill: TEXT, weight: 700 });
-  body += paragraph(P, 66, desc, { size: 13, maxWidth: W - 2 * P, lh: 1.45 }).body;
-  body += chips(P, H - P - 24, stack, MUTED, 6, 11);
+  let body = cardStyle((1 + i * 0.9).toFixed(1), W) + panel(W, H) + sweep(W, color);
+  body += `<rect class="bar" x="${P}" y="0" width="40" height="3" rx="1.5" fill="${color}"/>`;
+  body += `<g class="a1">${text(P, 40, name, { size: 17, fill: TEXT, weight: 700 })}</g>`;
+  body += `<g class="a2">${paragraph(P, 66, desc, { size: 13, maxWidth: W - 2 * P, lh: 1.45 }).body}</g>`;
+  body += `<g class="a3">${chips(P, H - P - 24, stack, MUTED, 6, 11)}</g>`;
   return svg(W, H, body, `${name}: ${desc}`);
 }
 
@@ -297,6 +322,6 @@ const TITLES = {
 for (const [k, v] of Object.entries(TITLES)) save(`title-${k}.svg`, title(...v));
 save('about.svg', about());
 save('experience.svg', experience());
-for (const [k, v] of Object.entries(PROJECTS)) save(`${k}.svg`, project(v));
-for (const [k, v] of Object.entries(GAMES)) save(`${k}.svg`, game(v));
+Object.entries(PROJECTS).forEach(([k, v], i) => save(`${k}.svg`, project(v, i)));
+Object.entries(GAMES).forEach(([k, v], i) => save(`${k}.svg`, game(v, i)));
 save('footer.svg', footer());
