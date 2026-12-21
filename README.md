@@ -40,3 +40,16 @@ Testo software e também construo. Trabalhei mais de 2 anos em times de produto,
 
 **Design**
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Desafio Perpart](https://github.com/gustavobione/desafio_perpart) | Sistema de aluguel de jogos de tabuleiro com login JWT e logs em tempo real. Fui finalista na efetivação. | NestJS · Prisma · PostgreSQL · Next.js 16 · Socket.io |
+| [Elite Dev: Filmes TMDb](https://github.com/gustavobione/Desafio--Verzel--Lista-de-Filmes-TMDb) | Teste técnico full-stack. API REST versionada (V1 a V4) testada no Postman, deploy em AWS EC2 + RDS. | Django · MySQL · React · TypeScript · Docker |
+| [AutoU: classificador de e-mails](https://github.com/gustavobione/Desafio-AutoU---Email-Classifier) | Classifica e-mails com o Gemini e sugere resposta. Resolvi os timeouts da IA rodando as chamadas em threadpool. | FastAPI · Gemini · React · shadcn/ui |
+| [Catálogo de Livros V2.0](https://github.com/gustavobione/Catalogo-de-Livros) | SPA com rotas, dashboard e recomendações. Separei componentes de lógica e de tela, com hook `useLocalStorage`. | React · React Router · Tailwind |
+| [NovaShop](https://github.com/gustavobione/NovaShop) | Análise de pedidos de um e-commerce: sazonalidade e por que o cancelamento é alto no tráfego pago. | Python · pandas |
+| [Quadro a Quadro](https://github.com/gustavobione/QuadroAQuadro) | Jogo educativo sobre animação, feito na faculdade. [Jogue no itch.io](https://flaver.itch.io/quadro-a-quadro). | Godot 4 · Python |
+
+Também fiz outros jogos na faculdade, cada um numa tecnologia: [Samurai Ishido](https://github.com/gustavobione/Samurai-Ishido), um Metroidvania 2D em Unity (level design e programação), e [CyberFlight](https://github.com/gustavobione/CyberFlight), em Processing.
