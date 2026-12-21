@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 60" width="880" height="60" role="img">
+<title>01 · Sobre</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#222c3a" stroke-opacity=".45" stroke-width="1"/></pattern></defs><rect width="880" height="60" rx="12" fill="#10161f"/><rect x=".5" y=".5" width="879" height="59" rx="12" fill="none" stroke="#222c3a"/>
+<rect x="16" y="15" width="44" height="30" rx="7" fill="#3ddc97" fill-opacity=".12" stroke="#3ddc97" stroke-opacity=".45"/>
+<text x="38" y="35" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#3ddc97" text-anchor="middle" >01</text>
+<text x="76" y="38" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" >Sobre</text>
+<text x="860" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="400" fill="#5b6779" text-anchor="end" >// quem sou</text>
+</svg>
