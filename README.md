@@ -1,68 +1,88 @@
-# Oi, eu sou o Gustavo Bione 👋
+<div align="center">
 
-**QA & Dev Web Júnior · Recife · disponível agora**
+<img src="profile/header.svg" width="100%" alt="Gustavo Bione — QA & Dev Web Júnior em Recife, disponível agora" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/gustavo-teixeira-bione-010194218/"><img src="https://img.shields.io/badge/LINKEDIN-10161f?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:gustavoteixeira394@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-10161f?style=for-the-badge&logo=gmail&logoColor=3ddc97" alt="E-mail" /></a>
+<a href="https://www.behance.net/gustavobione"><img src="https://img.shields.io/badge/BEHANCE-10161f?style=for-the-badge&logo=behance&logoColor=3ddc97" alt="Behance" /></a>
 
 <sub>🇬🇧 Junior QA & web developer from Recife, Brazil. I test UI, APIs and databases, and I build front-ends with React and Next.js. Open to remote work.</sub>
 
-Testo software e também construo. Trabalhei mais de 2 anos em times de produto, como QA e como dev front-end. Antes disso, foram 6 anos em faturamento e contabilidade, então estou acostumado a ler processo e conferir número.
+<br/><br/>
 
-- 🔎 **Noxtec (healthtech):** testei 732 cenários em UI, API e banco. Registrei 253 achados, 71 deles bugs (8 de segurança), e barrei 10 entregas antes de chegarem ao cliente.
-- 📄 **GeraDoc's 3.0 (Perpart):** refiz o design e o front-end. Criar um documento passou de ~8 h para ~40 min.
-- 🅿️ **Estacione (Perpart):** entreguei um PWA em Next.js em 1 mês e ajudei na API em NestJS.
+## <img src="profile/title-about.svg" width="880" alt="01 · Sobre" />
 
-## No que eu trabalho
+<img src="profile/about.svg" width="880" alt="Testo software e também construo. Mais de 2 anos em times de produto como QA e dev front-end, e 6 anos antes em faturamento e contabilidade. 732 cenários testados, 253 achados, −92% no tempo do GeraDoc's e PWA Estacione em 1 mês." />
 
-| | |
-|---|---|
-| **QA** | Testes manuais, exploratórios e de regressão em UI, API (Postman) e banco (SQL). Uso Playwright para passadas de tela com evidência. |
-| **Front-end** | Interfaces em React e Next.js com TypeScript, do Figma até o código. |
-| **UX/UI** | Desenho no Figma, monto protótipo e testo com quem vai usar antes de codar. |
+<br/><br/>
 
-## Stack
+## <img src="profile/title-experience.svg" width="880" alt="02 · Experiência" />
 
-**QA**
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+<img src="profile/experience.svg" width="880" alt="Noxtec (Tester QA Júnior, ago–dez/2026), Perpart (Estagiário → Auxiliar Técnico, out/2024–ago/2026) e Criamax (2023)." />
 
-**Dev**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<br/><br/>
 
-**Design**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+## <img src="profile/title-projects.svg" width="880" alt="03 · Projetos em destaque" />
 
-## Projetos em destaque
+<a href="https://github.com/gustavobione/desafio_perpart"><img src="profile/project-perpart.svg" width="49%" alt="Desafio Perpart" /></a>
+<a href="https://github.com/gustavobione/Desafio--Verzel--Lista-de-Filmes-TMDb"><img src="profile/project-elitedev.svg" width="49%" alt="Elite Dev: Filmes TMDb" /></a>
+<a href="https://github.com/gustavobione/Desafio-AutoU---Email-Classifier"><img src="profile/project-autou.svg" width="49%" alt="AutoU: classificador de e-mails" /></a>
+<a href="https://github.com/gustavobione/Catalogo-de-Livros"><img src="profile/project-catalogo.svg" width="49%" alt="Catálogo de Livros V2.0" /></a>
+<a href="https://github.com/gustavobione/NovaShop"><img src="profile/project-novashop.svg" width="49%" alt="NovaShop" /></a>
+<a href="https://github.com/gustavobione/QuadroAQuadro"><img src="profile/project-quadro.svg" width="49%" alt="Quadro a Quadro" /></a>
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [Desafio Perpart](https://github.com/gustavobione/desafio_perpart) | Sistema de aluguel de jogos de tabuleiro com login JWT e logs em tempo real. Fui finalista na efetivação. | NestJS · Prisma · PostgreSQL · Next.js 16 · Socket.io |
-| [Elite Dev: Filmes TMDb](https://github.com/gustavobione/Desafio--Verzel--Lista-de-Filmes-TMDb) | Teste técnico full-stack. API REST versionada (V1 a V4) testada no Postman, deploy em AWS EC2 + RDS. | Django · MySQL · React · TypeScript · Docker |
-| [AutoU: classificador de e-mails](https://github.com/gustavobione/Desafio-AutoU---Email-Classifier) | Classifica e-mails com o Gemini e sugere resposta. Resolvi os timeouts da IA rodando as chamadas em threadpool. | FastAPI · Gemini · React · shadcn/ui |
-| [Catálogo de Livros V2.0](https://github.com/gustavobione/Catalogo-de-Livros) | SPA com rotas, dashboard e recomendações. Separei componentes de lógica e de tela, com hook `useLocalStorage`. | React · React Router · Tailwind |
-| [NovaShop](https://github.com/gustavobione/NovaShop) | Análise de pedidos de um e-commerce: sazonalidade e por que o cancelamento é alto no tráfego pago. | Python · pandas |
-| [Quadro a Quadro](https://github.com/gustavobione/QuadroAQuadro) | Jogo educativo sobre animação, feito na faculdade. [Jogue no itch.io](https://flaver.itch.io/quadro-a-quadro). | Godot 4 · Python |
+<sub>🎮 O Quadro a Quadro está no ar: <a href="https://flaver.itch.io/quadro-a-quadro">jogue no itch.io</a>.</sub>
 
-Também fiz outros jogos na faculdade, cada um numa tecnologia: [Samurai Ishido](https://github.com/gustavobione/Samurai-Ishido), um Metroidvania 2D em Unity (level design e programação), e [CyberFlight](https://github.com/gustavobione/CyberFlight), em Processing.
+<br/><br/>
 
-## Agora estou
+## <img src="profile/title-games.svg" width="880" alt="04 · Jogos da faculdade" />
 
-- Terminando Ciência da Computação na UNINASSAU (previsão: 2027).
-- Construindo o **career-copilot**, uma ferramenta minha para organizar candidaturas e rascunhos de post.
+<a href="https://github.com/gustavobione/Samurai-Ishido"><img src="profile/game-samurai.svg" width="32%" alt="Samurai Ishido: Metroidvania 2D em Unity" /></a>
+<a href="https://github.com/gustavobione/Samurai-Ishido-Python"><img src="profile/game-samurai-rpg.svg" width="32%" alt="Samurai Ishido: RPG de texto em Python" /></a>
+<a href="https://github.com/gustavobione/CyberFlight"><img src="profile/game-cyberflight.svg" width="32%" alt="CyberFlight, em Processing" /></a>
 
-## Contato
+<br/><br/>
 
-Procuro vaga de **QA, Front-end ou Full-stack**, CLT ou PJ. Presencial ou híbrido em Recife, ou remoto.
+## <img src="profile/title-stack.svg" width="880" alt="05 · Stack" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/gustavo-teixeira-bione-010194218/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavoteixeira394@gmail.com)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/gustavobione)
+<img src="https://skillicons.dev/icons?i=postman,ts,js,react,nextjs,tailwind,nestjs,prisma,py,fastapi,django,postgres,mysql,docker,git,figma&theme=dark&perline=8" alt="Postman, TypeScript, JavaScript, React, Next.js, Tailwind, NestJS, Prisma, Python, FastAPI, Django, PostgreSQL, MySQL, Docker, Git, Figma" />
+
+<br/><br/>
+
+**◆ QA** &nbsp; <kbd>Postman + Runner</kbd> <kbd>Playwright</kbd> <kbd>k6</kbd> <kbd>SQL</kbd> <kbd>Jira</kbd> <kbd>Swagger</kbd> <kbd>DevTools</kbd>
+
+**◆ FRONT-END** &nbsp; <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind</kbd> <kbd>shadcn/ui</kbd>
+
+**◆ BACK-END** &nbsp; <kbd>NestJS</kbd> <kbd>Prisma</kbd> <kbd>Python</kbd> <kbd>FastAPI</kbd> <kbd>Django</kbd> <kbd>Docker</kbd>
+
+**◆ DESIGN** &nbsp; <kbd>Figma</kbd> <kbd>Design System</kbd> <kbd>Protótipo</kbd> <kbd>Pesquisa com usuário</kbd>
+
+**◆ JOGOS** &nbsp; <kbd>Unity (C#)</kbd> <kbd>Godot</kbd> <kbd>Processing</kbd>
+
+<br/>
+
+## <img src="profile/title-stats.svg" width="880" alt="06 · Atividade" />
+
+<img src="profile/stats.svg" width="880" alt="Números da minha atividade no GitHub" />
+
+<img src="profile/heatmap.svg" width="880" alt="Mapa de contribuições do último ano" />
+
+<br/><br/>
+
+## <img src="profile/title-contact.svg" width="880" alt="07 · Contato" />
+
+**Agora estou** terminando Ciência da Computação na UNINASSAU (previsão: 2027), aprofundando o que já uso em QA e front-end<br/>e construindo o **career-copilot**, uma ferramenta minha para organizar candidaturas e rascunhos de post.
+
+<br/>
+
+*Procuro vaga de **QA, Front-end ou Full-stack**, CLT ou PJ. Presencial ou híbrido em Recife, ou remoto.*
+
+[LinkedIn](https://www.linkedin.com/in/gustavo-teixeira-bione-010194218/) &nbsp;·&nbsp; [gustavoteixeira394@gmail.com](mailto:gustavoteixeira394@gmail.com) &nbsp;·&nbsp; [Behance](https://www.behance.net/gustavobione) &nbsp;·&nbsp; [Repositórios](https://github.com/gustavobione?tab=repositories)
+
+<br/>
+
+<img src="profile/footer.svg" width="880" alt="Obrigado pela visita" />
+
+</div>
