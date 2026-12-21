@@ -1,0 +1,6 @@
+# Rascunhos e arquivos locais
+.DS_Store
+Thumbs.db
+
+# Briefing local (não vai para o perfil)
+KICKOFF.md
