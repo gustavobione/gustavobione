@@ -73,7 +73,8 @@
 
 ## <img src="profile/title-contact.svg" width="880" alt="07 · Contato" />
 
-**Agora estou** terminando Ciência da Computação na UNINASSAU (previsão: 2027), aprofundando o que já uso em QA e front-end<br/>e construindo o **career-copilot**, uma ferramenta minha para organizar candidaturas e rascunhos de post.
+**Agora estou** terminando Ciência da Computação na UNINASSAU (2027) e aprofundando QA e front-end.<br/>
+Também construo o **career-copilot**, uma ferramenta minha para organizar candidaturas e posts.
 
 <br/>
 
