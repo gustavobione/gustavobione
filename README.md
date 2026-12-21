@@ -53,3 +53,16 @@ Testo software e também construo. Trabalhei mais de 2 anos em times de produto,
 | [Quadro a Quadro](https://github.com/gustavobione/QuadroAQuadro) | Jogo educativo sobre animação, feito na faculdade. [Jogue no itch.io](https://flaver.itch.io/quadro-a-quadro). | Godot 4 · Python |
 
 Também fiz outros jogos na faculdade, cada um numa tecnologia: [Samurai Ishido](https://github.com/gustavobione/Samurai-Ishido), um Metroidvania 2D em Unity (level design e programação), e [CyberFlight](https://github.com/gustavobione/CyberFlight), em Processing.
+
+## Agora estou
+
+- Terminando Ciência da Computação na UNINASSAU (previsão: 2027).
+- Construindo o **career-copilot**, uma ferramenta minha para organizar candidaturas e rascunhos de post.
+
+## Contato
+
+Procuro vaga de **QA, Front-end ou Full-stack**, CLT ou PJ. Presencial ou híbrido em Recife, ou remoto.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/gustavo-teixeira-bione-010194218/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavoteixeira394@gmail.com)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/gustavobione)
